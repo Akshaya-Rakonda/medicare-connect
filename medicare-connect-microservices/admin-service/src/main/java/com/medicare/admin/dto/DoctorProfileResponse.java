@@ -1,0 +1,7 @@
+package com.medicare.admin.dto;
+
+import java.math.BigDecimal;
+
+public record DoctorProfileResponse(Long doctorProfileId, Long userId, String doctorName, String email,
+                                    String specialization, String department, Integer experienceYears,
+                                    String qualification, String bio, BigDecimal consultationFee, String hospitalName) {}
